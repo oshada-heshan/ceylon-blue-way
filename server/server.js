@@ -3,6 +3,8 @@ const express = require("express");
 const cors = require("cors");
 const helmet = require("helmet");
 const rateLimit = require("express-rate-limit");
+const connectDB = require("./config/db");
+const authRoutes = require("./routes/authRoutes");
 require("dotenv").config();
 
 const app = express();
@@ -28,6 +30,8 @@ const limiter = rateLimit({
 
 app.use("/api", limiter);
 
+app.use("/api/auth", authRoutes);
+
 // Health check route
 app.get("/api/health", (req, res) => {
   res.status(200).json({
@@ -39,6 +43,12 @@ app.get("/api/health", (req, res) => {
 // Server
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
-  console.log(`Server running on port ${PORT}`);
-});
+const startServer = async () => {
+  await connectDB();
+
+  app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+  });
+};
+
+startServer();
