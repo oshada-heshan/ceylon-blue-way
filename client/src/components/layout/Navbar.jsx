@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const navLinks = [
@@ -12,6 +12,7 @@ const navLinks = [
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur-md">
@@ -39,7 +40,11 @@ function Navbar() {
             <Link
               key={link.name}
               to={link.path}
-              className="text-sm font-medium text-foreground transition-colors hover:text-[#1E5367]"
+              className={`text-sm font-medium transition-colors ${
+                location.pathname === link.path
+                  ? "text-[#1E5367] font-bold"
+                  : "text-foreground hover:text-[#1E5367]"
+              }`}
             >
               {link.name}
             </Link>
@@ -75,7 +80,11 @@ function Navbar() {
                 key={link.name}
                 to={link.path}
                 onClick={() => setMenuOpen(false)}
-                className="text-sm font-medium text-foreground hover:text-[#1E5367]"
+                className={`text-sm font-medium transition-colors ${
+                  location.pathname === link.path
+                    ? "text-[#1E5367] font-bold"
+                    : "text-foreground hover:text-[#1E5367]"
+                }`}
               >
                 {link.name}
               </Link>
