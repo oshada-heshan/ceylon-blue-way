@@ -84,11 +84,11 @@ function Hero() {
         <div className="relative mx-auto w-full max-w-lg">
           <div className="absolute -inset-4 rounded-2xl bg-[#D5AD65]/10 blur-2xl" />
 
-          <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-white/10 p-3 shadow-2xl backdrop-blur-sm">
+          <div className="group relative overflow-hidden rounded-2xl border border-white/15 bg-white/10 p-3 shadow-2xl backdrop-blur-sm">
             <img
               src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1000&q=85"
               alt="Premium Ceylon tea"
-              className="h-[340px] w-full rounded-xl object-cover sm:h-[430px]"
+              className="h-[340px] w-full rounded-xl object-cover transition-transform duration-700 group-hover:scale-105 sm:h-[430px]"
             />
 
             <div className="absolute bottom-7 left-7 right-7 rounded-xl border border-white/20 bg-[#102B46]/90 p-5 backdrop-blur-md">
