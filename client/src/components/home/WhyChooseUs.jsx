@@ -34,21 +34,21 @@ const benefits = [
 
 export default function WhyChooseUs() {
   return (
-    <section className="bg-slate-50 py-20">
+    <section className="min-h-full py-8 text-white sm:py-10 xl:py-20">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Section Heading */}
-        <div className="max-w-2xl mx-auto text-center mb-14">
-          <span className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">
+        <div className="mx-auto mb-6 max-w-2xl text-center sm:mb-8 xl:mb-14">
+          <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D5AD65]">
             Why Choose Us
           </span>
 
-          <h2 className="mt-3 text-3xl md:text-4xl font-bold text-slate-900">
+          <h2 className="mt-3 text-2xl font-bold text-white md:text-3xl xl:text-4xl">
             Your Trusted Partner for
-            <span className="text-emerald-700"> Sri Lankan Exports</span>
+            <span className="text-[#D5AD65]"> Sri Lankan Exports</span>
           </h2>
 
-          <p className="mt-4 text-slate-600 leading-relaxed">
+          <p className="mt-3 leading-relaxed text-slate-200 xl:mt-4">
             We bring together quality products, reliable sourcing,
             and dedicated service to create seamless international
             business connections.
@@ -56,24 +56,24 @@ export default function WhyChooseUs() {
         </div>
 
         {/* Benefits Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-4 md:gap-4 xl:gap-6">
           {benefits.map((benefit, index) => {
             const Icon = benefit.icon;
 
             return (
               <div
                 key={index}
-                className="group bg-white border border-slate-200 rounded-2xl p-7 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-slate-200/60"
+                className="group rounded-2xl border border-white/15 bg-[#173858]/95 p-4 transition-all duration-300 hover:-translate-y-2 hover:bg-[#1E5367] hover:shadow-xl hover:shadow-slate-900/30 xl:p-7"
               >
-                <div className="w-14 h-14 flex items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 mb-6 transition-colors duration-300 group-hover:bg-emerald-700 group-hover:text-white">
-                  <Icon size={28} strokeWidth={1.8} />
+                <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#D5AD65] text-[#102B46] transition-colors duration-300 group-hover:bg-white xl:mb-6 xl:h-14 xl:w-14">
+                  <Icon size={24} strokeWidth={1.8} />
                 </div>
 
-                <h3 className="text-lg font-bold text-slate-900 mb-3">
+                <h3 className="mb-3 text-lg font-bold text-white">
                   {benefit.title}
                 </h3>
 
-                <p className="text-sm text-slate-600 leading-7">
+                <p className="text-sm leading-7 text-slate-200">
                   {benefit.description}
                 </p>
               </div>

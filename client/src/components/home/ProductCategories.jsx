@@ -32,21 +32,21 @@ const categories = [
 
 export default function ProductCategories() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 text-white">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-10">
           <div>
-            <span className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-700">
+            <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D5AD65]">
               What We Export
             </span>
 
-            <h2 className="mt-3 text-3xl md:text-4xl font-bold text-slate-900">
+            <h2 className="mt-3 text-3xl font-bold text-white md:text-4xl">
               Explore Our Product Categories
             </h2>
 
-            <p className="mt-4 max-w-2xl text-slate-600 leading-relaxed">
+            <p className="mt-4 max-w-2xl leading-relaxed text-slate-200">
               Discover a diverse range of premium Sri Lankan products,
               carefully sourced to meet international quality standards.
             </p>
@@ -54,7 +54,7 @@ export default function ProductCategories() {
 
           <a
             href="/products"
-            className="text-emerald-700 font-semibold hover:text-emerald-900 transition-colors"
+            className="font-semibold text-[#D5AD65] transition-colors hover:text-[#E5C58D]"
           >
             View All Products →
           </a>

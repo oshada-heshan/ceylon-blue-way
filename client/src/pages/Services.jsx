@@ -1,6 +1,5 @@
 
-import Navbar from "../components/layout/Navbar";
-import Footer from "../components/home/Footer";
+import PageLayout from "../components/layout/PageLayout";
 import {
   Search,
   ShieldCheck,
@@ -37,21 +36,19 @@ const services = [
 
 function Services() {
   return (
-    <main>
-      <Navbar />
-
-      <section className="bg-slate-50 px-6 py-20">
+    <PageLayout>
+      <section className="px-6 py-20 text-white">
         <div className="mx-auto max-w-7xl">
           <div className="mb-14 max-w-3xl">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-blue-700">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-[#D5AD65]">
               What We Offer
             </p>
 
-            <h1 className="mb-5 text-4xl font-bold text-slate-900 md:text-5xl">
+            <h1 className="mb-5 text-4xl font-bold text-white md:text-5xl">
               Our Export Services
             </h1>
 
-            <p className="text-lg leading-8 text-slate-600">
+            <p className="text-lg leading-8 text-slate-200">
               We support international buyers through reliable sourcing,
               quality-focused processes, and professional export coordination.
             </p>
@@ -64,17 +61,17 @@ function Services() {
               return (
                 <div
                   key={index}
-                  className="rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+                  className="rounded-2xl border border-white/15 bg-[#173858]/90 p-7 transition duration-300 hover:-translate-y-1 hover:shadow-lg"
                 >
-                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-50 text-blue-700">
+                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-[#D5AD65] text-[#102B46]">
                     <Icon size={28} />
                   </div>
 
-                  <h2 className="mb-3 text-xl font-semibold text-slate-900">
+                  <h2 className="mb-3 text-xl font-semibold text-white">
                     {service.title}
                   </h2>
 
-                  <p className="leading-7 text-slate-600">
+                  <p className="leading-7 text-slate-200">
                     {service.description}
                   </p>
                 </div>
@@ -83,9 +80,7 @@ function Services() {
           </div>
         </div>
       </section>
-
-      <Footer />
-    </main>
+    </PageLayout>
   );
 }
 
